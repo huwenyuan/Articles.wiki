@@ -1,0 +1,27 @@
+###WebRTC
+[Ideas for WebRTC Implementation] (http://www.infoq.com/articles/webrtc-implementation-ideas) by Nikolai Bezruk.
+
+###JavaScript
+[JavaScript Functions — In-Depth] (https://dzone.com/articles/javascript-functions-in-depth?edition=147264&utm_source=Daily%20Digest&utm_medium=email&utm_content=DZone%20Daily%20Digest&utm_campaign=dd%202016-02-24&userid=340751) by Dave Bush
+
+###Microservices
+[Inter-Process Communication in a Microservices Architecture] (https://dzone.com/articles/building-microservices-inter-process-communication-2?edition=147263&utm_source=Spotlight&utm_medium=email&utm_content=queue&utm_campaign=integration%202016-02-25) by Chris Richardson
+
+###MEAN
+[MEAN Stack Apps Explained for Java Developers] (https://dzone.com/articles/mean-stack-apps-explained-for-java-developers?edition=147260&utm_source=Daily%20Digest&utm_medium=email&utm_content=DZone%20Daily%20Digest&utm_campaign=dd%202016-02-24&userid=340751) by Ajitesh Kumar
+
+###OO
+[Objects Should Be Immutable] (http://www.yegor256.com/2014/06/09/objects-should-be-immutable.html) by Yegor Bugayenko
+
+###HTTP2
+[How HTTP/2 Is Changing Web Performance Best Practices] (https://dzone.com/articles/how-http2-is-changing-web-performance-best-practic?edition=145252&utm_source=Spotlight&utm_medium=email&utm_content=queue&utm_campaign=performance%202016-02-19) by Clay Smith
+
+###Functional Programming
+[Understanding Lambda Expressions] (https://dzone.com/articles/understanding-lambda-expressions?edition=145252&utm_source=Spotlight&utm_medium=email&utm_content=queue&utm_campaign=performance%202016-02-19) by Luis Atencio
+
+###Java
+[Get Rid of Equals, CompareTo and toString] (https://dzone.com/articles/get-rid-of-equals-compareto-and-tostring?edition=147251&utm_source=Daily%20Digest&utm_medium=email&utm_content=DZone%20Daily%20Digest&utm_campaign=dd%202016-02-20&userid=340751) by Emil Forslund
+
+###Reactive Programming
+https://en.wikipedia.org/wiki/Reactive_programming
+
