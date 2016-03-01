@@ -20,8 +20,20 @@
 [Understanding Lambda Expressions] (https://dzone.com/articles/understanding-lambda-expressions?edition=145252&utm_source=Spotlight&utm_medium=email&utm_content=queue&utm_campaign=performance%202016-02-19) by Luis Atencio
 
 ###Java
-[Get Rid of Equals, CompareTo and toString] (https://dzone.com/articles/get-rid-of-equals-compareto-and-tostring?edition=147251&utm_source=Daily%20Digest&utm_medium=email&utm_content=DZone%20Daily%20Digest&utm_campaign=dd%202016-02-20&userid=340751) by Emil Forslund
+[Get Rid of Equals, CompareTo and toString] (https://dzone.com/articles/get-rid-of-equals-compareto-and-tostring?edition=147251&utm_source=Daily%20Digest&utm_medium=email&utm_content=DZone%20Daily%20Digest&utm_campaign=dd%202016-02-20&userid=340751) by Emil Forslund  
+
+[Java 8 Predicates and Functions] (http://www.byteslounge.com/tutorials/java-8-predicates-and-functions) By Gonçalo Marques
 
 ###Reactive Programming
 https://en.wikipedia.org/wiki/Reactive_programming
+
+###爬虫
+[Python爬虫学习系列教程] (http://cuiqingcai.com/1052.html)
+
+###翻墙
+[谈谈出国之后怎么“翻墙”回国内] (http://www.jianshu.com/p/e39ca94c076b)
+
+###Testing
+####Mockito
+[Java Mocking入门—使用Mockito] (http://www.cnblogs.com/ggjucheng/archive/2012/08/18/2645324.html)
 
