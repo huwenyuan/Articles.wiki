@@ -37,3 +37,6 @@ https://en.wikipedia.org/wiki/Reactive_programming
 ####Mockito
 [Java Mocking入门—使用Mockito] (http://www.cnblogs.com/ggjucheng/archive/2012/08/18/2645324.html)
 
+###IoT
+[Farm Automation System Based on Arduino and Raspberry Pi] (https://dzone.com/articles/farm-automation-system-based-on-arduino-and-raspbe?edition=149254&utm_source=Spotlight&utm_medium=email&utm_content=queue&utm_campaign=iot%202016-03-01) by Sony Arouje
+...automate a greenhouse or an open field using Arduino as Nodes Raspberry Pi as Brain...
