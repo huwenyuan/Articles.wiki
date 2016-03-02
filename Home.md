@@ -22,7 +22,9 @@
 ###Java
 [Get Rid of Equals, CompareTo and toString] (https://dzone.com/articles/get-rid-of-equals-compareto-and-tostring?edition=147251&utm_source=Daily%20Digest&utm_medium=email&utm_content=DZone%20Daily%20Digest&utm_campaign=dd%202016-02-20&userid=340751) by Emil Forslund  
 
-[Java 8 Predicates and Functions] (http://www.byteslounge.com/tutorials/java-8-predicates-and-functions) By Gonçalo Marques
+[Java 8 Predicates and Functions] (http://www.byteslounge.com/tutorials/java-8-predicates-and-functions) By Gonçalo Marques  
+
+[Parsing Any Language in Java in 5 Minutes Using ANTLR] (https://dzone.com/articles/parsing-any-language-in-java-in-5-minutes-using-an?edition=150251&utm_source=Daily%20Digest&utm_medium=email&utm_content=DZone%20Daily%20Digest&utm_campaign=dd%202016-03-01&userid=340751) by (Federico Tomassetti)
 
 ###Reactive Programming
 https://en.wikipedia.org/wiki/Reactive_programming
