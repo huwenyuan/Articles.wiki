@@ -4,6 +4,8 @@
 ###JavaScript
 [JavaScript Functions — In-Depth] (https://dzone.com/articles/javascript-functions-in-depth?edition=147264&utm_source=Daily%20Digest&utm_medium=email&utm_content=DZone%20Daily%20Digest&utm_campaign=dd%202016-02-24&userid=340751) by Dave Bush
 
+[JavaScript Objects: What You Don't Know CAN Hurt You] (https://dzone.com/articles/javascript-objects-what-you-dont-know-can-hurt-you?edition=150266&utm_source=Daily%20Digest&utm_medium=email&utm_content=DZone%20Daily%20Digest&utm_campaign=dd%202016-03-07&userid=340751) by Dave Bush
+
 ###Microservices
 [Inter-Process Communication in a Microservices Architecture] (https://dzone.com/articles/building-microservices-inter-process-communication-2?edition=147263&utm_source=Spotlight&utm_medium=email&utm_content=queue&utm_campaign=integration%202016-02-25) by Chris Richardson
 
