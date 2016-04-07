@@ -21,3 +21,5 @@
 **Objects are cheap**. Even Oracle thinks so:
 
 >The impact of object creation is often overestimated and can be offset by some of the efficiency associated with immutable objects. These include decreased overhead due to garbage collection, and the elimination of code needed to protect mutable objects from corruption.
+
+[Writing One-liners in Java 8] (https://dzone.com/articles/writing-one-liners-in-java-8?edition=157265&utm_source=Daily%20Digest&utm_medium=email&utm_content=DZone%20Daily%20Digest&utm_campaign=dd%202016-04-01&userid=340751) by Sg Ganesh
