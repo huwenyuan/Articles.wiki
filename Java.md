@@ -18,6 +18,6 @@
 
 >Classes should be immutable unless there's a very good reason to make them mutable....If a class cannot be made immutable, limit its mutability as much as possible.
 
-####Objects are cheap. Even Oracle thinks so:
+**Objects are cheap**. Even Oracle thinks so:
 
 >The impact of object creation is often overestimated and can be offset by some of the efficiency associated with immutable objects. These include decreased overhead due to garbage collection, and the elimination of code needed to protect mutable objects from corruption.
