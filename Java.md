@@ -12,6 +12,8 @@
 
 >*How to Create an Immutable Object in Java*? **The main action is to mark all fields as final**. This obviously means they cannot change after initial construction. Beware though, that you can still have a final field where the Object contained is mutable. In this case it is necessary to copy the Object when initially set in the constructor, and provide a copy of the Object when it is being accessed from outside the class.
 
+>If you succeed in making all your fields immutable then you may choose to also make them public - and remove redundant getters.
+
 <<**Effective Java**>>:
 
 >Classes should be immutable unless there's a very good reason to make them mutable....If a class cannot be made immutable, limit its mutability as much as possible.
